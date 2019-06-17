@@ -45,12 +45,12 @@ parsing to be able to deal with them later.
 into any markup language by the use of xslt.
 
 ## Documentation
-* [Release notes](release_notes)
-* [Introduction](introduction)
-* [Basics](basics)
-* [Basics of Schema](basics_schema)
+* [Release notes](https://org-tigris-jsapar.github.io/jsapar/release_notes)
+* [Introduction](https://org-tigris-jsapar.github.io/jsapar/introduction)
+* [Basics](https://org-tigris-jsapar.github.io/jsapar/basics)
+* [Basics of Schema](https://org-tigris-jsapar.github.io/jsapar/basics_schema)
 * [Javadocs API documentation](https://javadoc.io/doc/org.tigris.jsapar/jsapar)
-* [Upgrading from JSaPar 1.x versions](upgradingfrom1)
+* [Upgrading from JSaPar 1.x versions](https://org-tigris-jsapar.github.io/jsapar/upgradingfrom1)
 
 ## Resources
 * [Source code and issues](https://github.com/org-tigris-jsapar/jsapar)
