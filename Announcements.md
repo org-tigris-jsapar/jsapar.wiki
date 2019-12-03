@@ -1,4 +1,9 @@
 # Announcements
+### Version 2.1.1 is released 
+*2019-12-03*
+
+Some bugfixes. See [release notes](https://org-tigris-jsapar.github.io/jsapar/release_notes#2.1.1) for details
+
 ### Version 2.1.0 is released 
 *2019-11-05*
 
