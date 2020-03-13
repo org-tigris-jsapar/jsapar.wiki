@@ -4,6 +4,7 @@
 * Builder pattern makes it easier to create schemas and bean maps in code.
 * Compose performance improvements
 * Changed to use java.util.function.Consumer instead of native LineEventListener
+
 See [release notes](https://org-tigris-jsapar.github.io/jsapar/release_notes#2.2.0) for details
 
 ### Version 2.1.1 is released 
