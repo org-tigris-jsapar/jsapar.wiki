@@ -1,10 +1,15 @@
 # Announcements
-### Version 2.2.0 is released
+### Version 2.3.0 is released
+*2023-05-19*
+* Improved java stream support while parsing. 
+* Improved mapping of java bean to schema with annotations
+* Bug fixes
+See [release notes](https://org-tigris-jsapar.github.io/jsapar/release_notes#2.3.0) for details
+
 *2020-03-13*
 * Builder pattern makes it easier to create schemas and bean maps in code.
 * Compose performance improvements
 * Changed to use java.util.function.Consumer instead of native LineEventListener
-
 See [release notes](https://org-tigris-jsapar.github.io/jsapar/release_notes#2.2.0) for details
 
 ### Version 2.1.1 is released 
