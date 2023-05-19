@@ -6,6 +6,7 @@
 * Bug fixes
 See [release notes](https://org-tigris-jsapar.github.io/jsapar/release_notes#2.3.0) for details
 
+### Version 2.2.0 is released
 *2020-03-13*
 * Builder pattern makes it easier to create schemas and bean maps in code.
 * Compose performance improvements
